@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Regex Lab",
+    "description": "Regex tester inside the chat: live match highlighting, flags, capture groups, replace preview and 12 built-in templates, with a ReDoS timeout guard."
+  }
+}

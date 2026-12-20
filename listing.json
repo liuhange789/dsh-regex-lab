@@ -1,0 +1,19 @@
+{
+  "name": "@liuhange/dsh-regex-lab",
+  "displayName": { "en": "Regex Lab", "zh": "正则实验室" },
+  "tagline": {
+    "en": "Test a regex right in the chat — highlights, groups, replace, templates, ReDoS guard.",
+    "zh": "在对话里直接测正则：高亮匹配、分组、替换、模板库，自带 ReDoS 保护"
+  },
+  "description": {
+    "en": "Regex tester inside the chat: live match highlighting (⟦match⟧), index/length/capture groups, g/i/m/s/u/y flags, replace preview, 12 built-in templates (email, url, date, time, ipv4, phone-cn, hex-color, number, cjk, quoted, todo, markdown-link) and syntax validation. Runs in a short-lived child process with a 500ms timeout so catastrophic backtracking cannot freeze the agent. No config, no API key.",
+    "zh": "对话内正则测试：实时高亮匹配（⟦匹配⟧）、下标/长度/捕获分组、g/i/m/s/u/y 标志位、替换预览、12 个内置模板（邮箱、网址、日期、时间、IPv4、手机号、十六进制颜色、数字、中文、引号串、TODO、Markdown 链接）与语法校验。在独立子进程中运行并带 500ms 超时，灾难性回溯不会卡死会话。零配置、零密钥。"
+  },
+  "tags": ["dsh", "regex", "regexp", "tester", "highlight", "developer"],
+  "tools": ["regex_lab_test", "regex_lab_templates", "regex_lab_validate"],
+  "commands": ["regex"],
+  "install": "dsh plugin --profile web add @liuhange/dsh-regex-lab",
+  "compat": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20", "l5": true },
+  "license": "MIT",
+  "price": 0
+}

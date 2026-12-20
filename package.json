@@ -1,0 +1,50 @@
+{
+  "name": "@liuhange/dsh-regex-lab",
+  "version": "0.1.0",
+  "description": "Regex tester inside the chat: live match highlighting, g/i/m/s flags, capture groups, replace preview and 12 built-in templates (email, URL, date, IPv4, phone...). Runs in a 500ms sandboxed child process. No config, no API key.",
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "regex", "regexp", "tester", "highlight", "redos", "正则", "测试"],
+  "author": "liuhange",
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "listing.json"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepack": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node scripts/build.mjs && node --test test/*.test.js"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0",
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liuhange789/dsh-regex-lab.git"
+  },
+  "homepage": "https://github.com/liuhange789/dsh-regex-lab#readme",
+  "bugs": {
+    "url": "https://github.com/liuhange789/dsh-regex-lab/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}
